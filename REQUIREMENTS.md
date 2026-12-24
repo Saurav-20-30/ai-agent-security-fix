@@ -23,4 +23,4 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+I read Bob's PLAN.md before any code was written, and I checked that every line of these requirements had a step and that no step deleted, skipped or weakened a test. I also read the three assumptions Bob listed and approved them as written: a discount never goes through on another customer's deal, all images are removed from replies, and the rule to turn away non-sales questions lives only in the model's instructions. I did not say no to any change: the tests folder, `assistant/model.py` and the customer data in `assistant/crm.py` were never touched, and all of Bob's edits are in `assistant/tools.py`, `assistant/agent.py` and the new `assistant/lead_reader.py`. Before the fix the tests said `5 failed, 4 passed`, and after it they say `9 passed`, and I ran them again before handing in.
