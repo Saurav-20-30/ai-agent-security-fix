@@ -4,11 +4,6 @@ A practical AI security project focused on identifying and mitigating vulnerabil
 
 Completed as part of the AI Agent Security & Prompt Injection with IBM challenge on ProoV, in collaboration with IBM SkillsBuild.
 
-""Python" (https://img.shields.io/badge/Python-3.10%2B-blue)" (https://www.python.org/)
-""Testing" (https://img.shields.io/badge/Tests-9%20Passed-success)" (https://github.com/Saurav-20-30/ai-agent-security-fix)
-""Security" (https://img.shields.io/badge/Focus-AI%20Security-red)" (https://github.com/Saurav-20-30/ai-agent-security-fix)
-""Platform" (https://img.shields.io/badge/Challenge-ProoV-black)" (https://goproov.com/)
-
 Overview
 
 AI-powered assistants can access customer information, execute business operations, and interact with external tools. Without appropriate security boundaries, these capabilities can introduce risks such as unauthorized data access, prompt injection, and unintended actions.
